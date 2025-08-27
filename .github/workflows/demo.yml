@@ -1,13 +1,11 @@
+---
 name: Hello World
-
 on:
- push:
-     branches: main
-     
+  push:
+    branches: main
 jobs:
-   demo:
-     runs-on: ubuntu-latest
-     
-     steps:
-       -name:Greetings
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greetings
         run: echo "Hello World!"
